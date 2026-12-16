@@ -1,0 +1,12 @@
+:root{--f:'IBM Plex Sans Arabic',sans-serif;--fl:'IBM Plex Sans Arabic',sans-serif;
+--bg:#F7F3EC;--card:#fff;--side:#FFFDF9;--ink:#1D2B26;--ink2:#4A5A53;--muted:#7E8A84;--line:#E7E0D4;
+--accent:#1F4D3F;--accent2:#C6A15B;--soft:#ECF1ED;--shadow:rgba(31,77,63,.22);
+--up:#22794E;--upbg:#E6F4EC;--dn:#A82F2F;--dnbg:#FBE9E9}
+
+/* mobile bottom nav — LAMSA identity: cream bar, thin icons, gold underline */
+.mnav{background:#FFFDF9;border-top:1px solid #E7E0D4;height:72px;padding:0 4px 10px;align-items:flex-end}
+.mnav a{position:relative;padding:10px 0 4px;color:#7E8A84;font-size:8.5px;gap:6px}
+.mnav a svg{width:20px;height:20px;stroke-width:1.45}
+.mnav a.on{color:#1F4D3F}
+.mnav a.on svg{stroke-width:1.9}
+.mnav a.on::after{content:'';position:absolute;bottom:0;inset-inline:34%;height:3px;border-radius:3px 3px 0 0;background:#C6A15B}

@@ -1,0 +1,53 @@
+:root{--f:'El Messiri',system-ui,sans-serif;--fl:'El Messiri',sans-serif;--bg:#F7F3EC;--card:#fff;--ink:#1D2B26;--muted:#7E8A84;--line:#E7E0D4;--accent:#1F4D3F;--accent2:#C6A15B;--soft:#ECF1ED}
+.sb{direction:ltr}
+.logo{font-size:23px;letter-spacing:-.3px}
+.hd h2{font-size:16px;font-weight:700;margin:0}
+.crumb{font-size:10.5px;color:var(--muted);margin-top:3px}
+.hero{height:214px;border-radius:26px}
+.hero h1{font-size:23px}
+.cat .ph{width:56px;height:56px;border-radius:16px}
+.cat{width:56px;flex:0 0 56px;font-size:10px}
+.srv{display:flex;align-items:center;gap:11px;background:var(--card);border-radius:16px;padding:11px 13px;margin:0 20px 9px;box-shadow:0 5px 14px rgba(29,43,38,.05)}
+.srv .ico{width:44px;height:44px;border-radius:14px;background:var(--soft);color:var(--accent);display:grid;place-items:center;flex:0 0 44px}
+.srv .ico svg{width:21px;height:21px}
+.srv b{font-size:12.5px;display:block}
+.srv span{font-size:10px;color:var(--muted);display:block;margin-top:3px}
+.srv .pr{font-size:12px;font-weight:800;color:var(--accent);margin-top:4px;display:block}
+.srv .add{width:34px;height:34px;border-radius:11px;background:var(--accent);color:#fff;display:grid;place-items:center;flex:0 0 34px}
+.srv .add svg{width:15px;height:15px}
+.pkg{background:var(--card);border-radius:20px;overflow:hidden;margin:0 20px 12px;box-shadow:0 8px 20px rgba(29,43,38,.07);position:relative}
+.pkg img{width:100%;height:132px}
+.pkg .b{padding:12px 14px 14px}
+.pkg b{font-size:14px;display:block}
+.pkg p{margin:5px 0 0;font-size:10.5px;color:var(--muted);line-height:1.6}
+.pkg .row{margin-top:10px}
+.pkg .price{font-size:14px;font-weight:800;color:var(--accent)}
+.pkg .price s{font-size:10px;color:#A9B0AA;margin-right:5px}
+.pkg .go{background:var(--accent);color:#fff;font-size:10.5px;font-weight:700;padding:8px 13px;border-radius:10px}
+.pkg .tag{position:absolute;top:10px;right:10px;background:var(--accent2);color:#3A2C10;font-size:9.5px;font-weight:800;padding:4px 8px;border-radius:8px}
+.tm{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:18px;padding:11px 13px;margin:0 20px 10px;box-shadow:0 5px 14px rgba(29,43,38,.05)}
+.tm img{width:54px;height:54px;border-radius:16px}
+.tm b{font-size:12.5px;display:block}
+.tm span{font-size:10px;color:var(--muted);display:block;margin-top:2px}
+.tm .rt{display:flex;align-items:center;gap:3px;font-size:9.5px;color:#8A6A1E;margin-top:4px;font-weight:700}
+.tm .rt svg{width:10px;height:10px;color:#D9A93C}
+.tm .go{margin-right:auto;border:1.3px solid var(--line);border-radius:11px;padding:7px 11px;font-size:10px;font-weight:700;color:var(--accent)}
+.cal{display:flex;gap:7px;padding:0 20px;overflow:hidden}
+.cal .d{flex:0 0 52px;height:66px;border-radius:15px;background:var(--card);border:1.3px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.cal .d span{font-size:9px;color:var(--muted);font-weight:600}
+.cal .d b{font-size:15px}
+.cal .d.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.cal .d.on span{color:rgba(255,255,255,.75)}
+.slots{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:0 20px}
+.slots div{height:40px;border-radius:12px;border:1.3px solid var(--line);display:grid;place-items:center;font-size:11.5px;font-weight:700;background:var(--card)}
+.slots div.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.slots div.off{color:#C4CAC5;background:#F2F0EA;border-style:dashed}
+.ok{width:78px;height:78px;border-radius:50%;background:var(--soft);color:var(--accent);display:grid;place-items:center;margin:0 auto}
+.ok svg{width:36px;height:36px}
+.code{display:flex;align-items:center;justify-content:space-between;background:var(--card);border-radius:16px;padding:14px 16px;margin:0 20px;box-shadow:0 5px 14px rgba(29,43,38,.05)}
+.code b{font-size:15px;letter-spacing:2px}
+.bk{background:var(--card);border-radius:20px;margin:0 20px 12px;padding:14px;box-shadow:0 6px 18px rgba(29,43,38,.06)}
+.bk .row{display:flex;justify-content:space-between;font-size:11.5px;margin-bottom:8px;color:var(--muted)}
+.bk .row b{color:var(--ink);font-weight:700}
+.bk .hd2{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;margin-bottom:10px}
+.bk .hd2 .dot{width:8px;height:8px;border-radius:50%;background:#2E9E63}
